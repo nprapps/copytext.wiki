@@ -4,7 +4,7 @@
   * ``CHANGELOG``
   * ``setup.py``
   * ``docs/conf.py``
-1. Tag the release: ``git tag -a x.y.z; git push``
+1. Tag the release: ``git tag -a x.y.z; git push --tags``
 1. Roll out to PyPI: ``python setup.py sdist upload``
 1. Iterate the version number in all files where it is specified. (see list above)
 1. Flag the new version for building on Read the Docs.
